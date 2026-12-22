@@ -1,10 +1,10 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "streetteam-hosted",
-  "version": "0.4.2",
-  "description": "Official StreetTeam plugin from Modern Musician",
+  "version": "0.5.2",
+  "description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes.",
   "metadata": {
-    "description": "Securely connect Claude to the StreetTeam artists and communities each user is authorized to manage."
+    "description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes."
   },
   "owner": {
     "name": "Modern Musician",
@@ -14,8 +14,8 @@
     {
       "name": "streetteam",
       "source": "./plugins/streetteam",
-      "description": "Securely work with the StreetTeam artists and communities you are authorized to manage.",
-      "version": "0.4.2",
+      "description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes.",
+      "version": "0.5.2",
       "author": {
         "name": "Modern Musician",
         "email": "support@modernmusician.me"

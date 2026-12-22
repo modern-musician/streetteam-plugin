@@ -1,8 +1,8 @@
 {
 	"name": "streetteam",
 	"displayName": "StreetTeam",
-	"version": "0.4.2",
-	"description": "Securely work with the StreetTeam artists and communities you are authorized to manage.",
+	"version": "0.5.2",
+	"description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes.",
 	"author": {
 		"name": "Modern Musician",
 		"email": "support@modernmusician.me",

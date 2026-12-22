@@ -81,6 +81,17 @@ or approval; read the changed item back to verify success.
 - “Review my overdue follow-ups and draft the next steps.”
 - “Summarize my latest call and suggest action items.”
 
+## Phone calls and recordings
+
+Saving a call brief does not dial anyone. Before starting a paid AI call, confirm the recipient,
+purpose, approved information, time limit, retry plan and voicemail policy. Only call people you
+have permission to contact.
+
+The AI assistant opens by identifying itself as AI and naming the team it calls for. It tells
+the person that the team keeps a written transcript. If audio recording is enabled, it asks for
+permission and waits for a clear yes before recording audio. If the person declines, the assistant
+ends the call. Voicemails include the AI introduction, even with a saved script.
+
 ## Updates and recovery
 
 - **Tools missing:** check `codex mcp list` or Claude Code's `/mcp`, enable the connection, and start
