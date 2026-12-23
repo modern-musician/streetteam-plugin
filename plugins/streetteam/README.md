@@ -41,30 +41,13 @@ Codex asks you to sign in to StreetTeam when the plugin installs. Start a new co
 
 ### Claude and ChatGPT apps
 
-Find **StreetTeam** in the app's connector or app directory and choose **Connect**. Until the
-listing is available in yours, use the manual connection below. Your workspace owner may need to
-allow connectors for your plan or organization.
+Find **StreetTeam** in the app's connector or app directory and choose **Connect**. Your
+workspace owner may need to allow connectors for your plan or organization.
 
-## Connect manually
+## What it leaves out
 
-Use this only when you cannot install the plugin. Do not add it alongside the plugin: two
-connections show nearly every tool twice.
-
-Server URL: **https://streetteam.fm/api/mcp**
-
-- **Claude web, desktop and mobile:** Settings → Connectors → Add custom connector, then enter the
-  server URL and connect your StreetTeam account.
-- **Claude Code:** `claude mcp add --transport http --scope user streetteam-hosted
-https://streetteam.fm/api/mcp`, then `/mcp` to sign in.
-- **Codex:** `codex mcp add streetteam-hosted --url https://streetteam.fm/api/mcp`, then
-  `codex mcp login streetteam-hosted`.
-
-Step-by-step instructions for every assistant, including the ChatGPT web app, live at
-<https://streetteam.fm/docs/mcp>.
-
-The plugin does not include tools for bank transfers, contractor payments or revenue share
-statements. Those are in the StreetTeam app. An organization whose team prepares them with an assistant can use this direct
-connection in place of the plugin; every payment still needs a person's approval in StreetTeam.
+Bank transfers, contractor payments and revenue share statements are not part of this plugin. A
+person does those in the StreetTeam app.
 
 ## Sign in and verify
 
@@ -100,9 +83,8 @@ ends the call. Voicemails include the AI introduction, even with a saved script.
 
 - **Tools missing:** check `codex mcp list` or Claude Code's `/mcp`, enable the connection, and start
   a new conversation. For a plugin update, use the marketplace that installed it.
-- **Sign-in expired:** use `codex mcp login streetteam-hosted` for the manual connection above,
-  Claude Code's `/mcp`, or reconnect in Claude's connector settings. Plugin connections use the
-  host's plugin sign-in flow. Report recurring sign-in failures rather than repeatedly reinstalling.
+- **Sign-in expired:** use Claude Code's `/mcp`, Codex's plugin sign-in, or reconnect in Claude's
+  connector settings. Report recurring sign-in failures rather than repeatedly reinstalling.
 - **Access denied:** verify the account, artist role, and granted OAuth permissions. Reconnecting
   cannot grant a role your StreetTeam account does not have.
 - **Interrupted read:** retry once after a brief pause, respecting any retry delay.

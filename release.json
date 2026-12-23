@@ -1,19 +1,19 @@
 {
-  "version": "0.5.3",
+  "version": "0.5.4",
   "files": {
-    "plugins/streetteam/.claude-plugin/marketplace.json": "f21b1aac7b87fa7c7238ff26f2c8f470b272931f81c8535d1ee02067bda90a2c",
-    "plugins/streetteam/.claude-plugin/plugin.json": "868cf5b2f3cf1296781a97db5418a26652956481cd0ebd36bb1cae242c811393",
-    "plugins/streetteam/.codex-plugin/plugin.json": "ccf669844af04e973ef41616f47605409a1538ad55ae7f2f0d824a9433d7589b",
+    "plugins/streetteam/.claude-plugin/marketplace.json": "8aa20782ffe6940f790d42fd315f62d67892b40e9033ed4167756986cca65d85",
+    "plugins/streetteam/.claude-plugin/plugin.json": "0324496a846f1d19436abc797786369c87e6319cc791171a1fe6100395194bce",
+    "plugins/streetteam/.codex-plugin/plugin.json": "3268ff5cd44c532aa71bbb2c24c8849b82636e53b2726e2ac7d483d8d2c349f1",
     "plugins/streetteam/.mcp.json": "27a5e3e591e4baec364633e729c100a61e69c14fea40cd723a2ded0d585ed495",
     "plugins/streetteam/LICENSE": "f694949b7f758a6d214c696dc09c81fdfa3161025535405a364071323b38cef6",
-    "plugins/streetteam/README.md": "98d0c081486430791a03bc09dea0e7ba181fe93853b4672024e9821dc0bc1ea9",
+    "plugins/streetteam/README.md": "13ed60fc651537891999302340184f969a6fac2b7bde7e0d8a242b98164f61c2",
     "plugins/streetteam/SECURITY.md": "ccb0dea4f436cf6ef3d1ec4075d094939728910f9d41d1fd5493c808f9b2b43b",
     "plugins/streetteam/assets/icon.png": "a19bd8373b5e3468347130b9285935bb56233a33330a4da531b0c59e62d971d1",
     "plugins/streetteam/skills/streetteam/SKILL.md": "6e26a5a3f98dfc9f8abb1c317fab257a6fcf5da8b7ee19a4a13515ea805640d9",
     "plugins/streetteam/.claude-plugin/icon.png": "a19bd8373b5e3468347130b9285935bb56233a33330a4da531b0c59e62d971d1",
-    "README.md": "98d0c081486430791a03bc09dea0e7ba181fe93853b4672024e9821dc0bc1ea9",
+    "README.md": "13ed60fc651537891999302340184f969a6fac2b7bde7e0d8a242b98164f61c2",
     "LICENSE": "f694949b7f758a6d214c696dc09c81fdfa3161025535405a364071323b38cef6",
     ".agents/plugins/marketplace.json": "874ef0895f5a3dc1757cf27e1b8b9f786a36ca2e3515a52f674e15720a7a09fe",
-    ".claude-plugin/marketplace.json": "b588e4b2a6903f153aeba1f6852dd6bd14135d76ca2f546d9b3d2a3fa645aa0a"
+    ".claude-plugin/marketplace.json": "ab5211cab6fba094dbf4c05fb7b1667f467558bcd00cd335e97ba0a79bea6c0d"
   }
 }
