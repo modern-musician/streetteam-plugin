@@ -47,8 +47,8 @@ allow connectors for your plan or organization.
 
 ## Connect manually
 
-Use this only when you cannot install the plugin. Do not add it alongside the plugin: both use the
-same hosted tools, and two connections show every tool twice.
+Use this only when you cannot install the plugin. Do not add it alongside the plugin: two
+connections show nearly every tool twice.
 
 Server URL: **https://streetteam.fm/api/mcp**
 
@@ -61,6 +61,10 @@ https://streetteam.fm/api/mcp`, then `/mcp` to sign in.
 
 Step-by-step instructions for every assistant, including the ChatGPT web app, live at
 <https://streetteam.fm/docs/mcp>.
+
+The plugin does not include tools for bank transfers, contractor payments or revenue share
+statements. Those are in the StreetTeam app. An organization whose team prepares them with an assistant can use this direct
+connection in place of the plugin; every payment still needs a person's approval in StreetTeam.
 
 ## Sign in and verify
 

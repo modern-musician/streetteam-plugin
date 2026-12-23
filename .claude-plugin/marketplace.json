@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "streetteam-hosted",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes.",
   "metadata": {
     "description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes."
@@ -15,7 +15,7 @@
       "name": "streetteam",
       "source": "./plugins/streetteam",
       "description": "Manage artist communities, tasks and follow-ups in StreetTeam. On authorized calls, the AI assistant names the team it calls for, identifies itself as AI and gives a transcript notice. Audio recording requires a clear yes.",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "author": {
         "name": "Modern Musician",
         "email": "support@modernmusician.me"
