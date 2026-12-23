@@ -46,8 +46,9 @@ workspace owner may need to allow connectors for your plan or organization.
 
 ## What it leaves out
 
-Bank transfers, contractor payments and revenue share statements are not part of this plugin. A
-person does those in the StreetTeam app.
+This plugin cannot send a bank transfer, pay a contractor or open a revenue share statement. A
+person does those in the StreetTeam app. With the payouts permission, it can read and edit
+StreetTeam's payout draft and add commission adjustments. A person submits the draft in the app.
 
 ## Sign in and verify
 

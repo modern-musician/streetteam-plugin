@@ -10,8 +10,8 @@ data, payment details, or other secrets in the report.
 If you believe credentials or customer data are actively exposed, revoke the StreetTeam connection
 under **Account → AI Connections** and identify the report as urgent.
 
-## Team permissions and payout preparation
+## Team permissions and payouts
 
 Every artist operation is intersected with current named team permissions. Custom roles combine grants; active per-person denials take precedence, including over Admin. Broad Read/Write consent cannot bypass a team restriction. Narrow content, community, workspace, commerce and settings consent families are available.
 
-Team onboarding (`streetteam:team`), access management (`streetteam:access`) and payout preparation/reconciliation (`streetteam:payouts`) require separate consent. Bank recipient responses are masked. The shared bank connection is restricted to platform administrators. No MCP tool submits a bank payment. An authenticated human reviews the immutable amount/source/destination in StreetTeam before requesting payment; uncertain results cannot be retried. Recovery remains pending until bank funding matches the review.
+Team onboarding (`streetteam:team`), access management (`streetteam:access`) and payouts (`streetteam:payouts`) require separate consent. The payouts permission covers StreetTeam's own payout draft and commission adjustments. This plugin has no tool that reads the connected bank account, links a payout recipient, prepares a bank payment or sends one. A person does those in the StreetTeam app.
